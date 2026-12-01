@@ -1,0 +1,1 @@
+# Fichier vide (indique à Python que routes/ est un module)
