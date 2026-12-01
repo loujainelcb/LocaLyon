@@ -1,2 +1,4127 @@
-
-[]
+[
+  {
+    "id": "osm_249092319",
+    "nom": "Boulangerie Patisserie des Gratte Ciel",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "40 Rue Michel Servet",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7658698,
+      "longitude": 4.8788661,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7658698,4.8788661"
+    },
+    "horaires": "Mo-Su 06:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33478843239",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_249092321",
+    "nom": "Boucherie Pinatel",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "42 Rue Michel Servet",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7657267,
+      "longitude": 4.8788714,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7657267,4.8788714"
+    },
+    "horaires": "Tu-Sa 07:30-12:30,15:30-19:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33478848283",
+      "site_web": "https://www.facebook.com/BoucheriePinatel"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_270470628",
+    "nom": "Cerise et Potiron",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Lyon.",
+    "localisation": {
+      "adresse": "5 Boulevard des Brotteaux",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7690645,
+      "longitude": 4.8572144,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7690645,4.8572144"
+    },
+    "horaires": "Mo-Sa 08:30-20:30, Su 08:30-12:45",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78 24 22 01",
+      "site_web": "https://www.cerise-et-potiron.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_727319729",
+    "nom": "La Pétrie de Montchat",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "5 Rue Louis",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7537859,
+      "longitude": 4.8877144,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7537859,4.8877144"
+    },
+    "horaires": "Mo-Sa 06:00-19:00; Su 06:00-12:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 9 55 71 07 75",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_730495352",
+    "nom": "Boulangerie Mariette",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "182 Cours Émile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7692988,
+      "longitude": 4.881294,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7692988,4.881294"
+    },
+    "horaires": "Mo-Su 06:30-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_863999193",
+    "nom": "Maison Vessiere",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "51 Cours Richard Vitton",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7537525,
+      "longitude": 4.8913602,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7537525,4.8913602"
+    },
+    "horaires": "Tu-Fr 07:00-13:00,15:00-19:00; Sa 07:30-13:30,15:00-19:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 54 72 62",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_948277203",
+    "nom": "L'isle aux Pains",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "167 Avenue Félix Faure",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.754758,
+      "longitude": 4.8674124,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.754758,4.8674124"
+    },
+    "horaires": "Mo-Fr 07:00-19:30; Sa 07:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1132323113",
+    "nom": "La mie de pain",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "17 Place Wilson",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7740826,
+      "longitude": 4.8683183,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7740826,4.8683183"
+    },
+    "horaires": "Mo-Sa 06:30-19:00; Su 07:00-13:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1241288644",
+    "nom": "Boulangerie Jacquier",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "180 Rue Francis de Pressensé",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7711432,
+      "longitude": 4.8853607,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7711432,4.8853607"
+    },
+    "horaires": "Mo-Sa 06:00-19:15; Su 07:00-12:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1242371148",
+    "nom": "Pacard",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "263 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7678187,
+      "longitude": 4.8893821,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7678187,4.8893821"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1242371164",
+    "nom": "Les Jardins de Provence",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Villeurbanne.",
+    "localisation": {
+      "adresse": "265 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.767795,
+      "longitude": 4.8895429,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.767795,4.8895429"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1345323858",
+    "nom": "Cerise et Potiron",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Lyon.",
+    "localisation": {
+      "adresse": "36bis Avenue Lacassagne",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7537118,
+      "longitude": 4.8675573,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7537118,4.8675573"
+    },
+    "horaires": "Mo-Sa 08:00-19:30; Su 08:30-12:30",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 72 33 82 71",
+      "site_web": "https://www.cerise-et-potiron.fr/store/lacassagne-lyon-3/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1345495942",
+    "nom": "Boissy",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "32 Avenue Lacassagne",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7543348,
+      "longitude": 4.8666674,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7543348,4.8666674"
+    },
+    "horaires": "Tu-Fr 07:30-12:30,15:00-19:30; Mo 15:00-19:30; Sa 07:30-12:30",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1363074142",
+    "nom": "Les Halles Du Totem",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "17 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.763881,
+      "longitude": 4.8722163,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.763881,4.8722163"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 9 86 40 89 04",
+      "site_web": "https://leshallesdutotem.com/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1395956925",
+    "nom": "Chez Jules",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "42 Boulevard des Brotteaux",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7664694,
+      "longitude": 4.8566959,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7664694,4.8566959"
+    },
+    "horaires": "Mo-Sa 06:30-20:00; Su 07:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78 24 35 92",
+      "site_web": "https://www.boulangeriechezjules.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1396669528",
+    "nom": "Marché de Croix luizet",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Villeurbanne.",
+    "localisation": {
+      "adresse": "5 Place de Croix-Luizet",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7807121,
+      "longitude": 4.8830869,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7807121,4.8830869"
+    },
+    "horaires": "Sa 08:00-12:00; Th 08:00-12:00",
+    "produits": [
+      "Marche"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1421725105",
+    "nom": "Bettant",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "33 Avenue Henri Barbusse",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7675559,
+      "longitude": 4.8797527,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7675559,4.8797527"
+    },
+    "horaires": "Mo-Su 06:30-19:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1422045241",
+    "nom": "Maison Vessiere",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "6 Rue Paul Verlaine",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7689808,
+      "longitude": 4.8801005,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7689808,4.8801005"
+    },
+    "horaires": "Tu-Fr 08:00-19:00; Sa 07:00-19:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1422045265",
+    "nom": "Maison Peycelon",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "6 Rue Paul Verlaine",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.769058,
+      "longitude": 4.8801109,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.769058,4.8801109"
+    },
+    "horaires": "Mo-Sa 05:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 03 98 22",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1422045269",
+    "nom": "Cerise et Potiron",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Villeurbanne.",
+    "localisation": {
+      "adresse": "112 Rue Anatole France",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7680916,
+      "longitude": 4.8797595,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7680916,4.8797595"
+    },
+    "horaires": "Mo-Sa 08:00-19:30; Su 08:30-12:30",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78 85 99 35",
+      "site_web": "https://www.cerise-et-potiron.fr/store/gratte-ciel-villeurbanne/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1422070742",
+    "nom": "Sagne",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "29 Avenue Henri Barbusse",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.767808,
+      "longitude": 4.8797538,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.767808,4.8797538"
+    },
+    "horaires": "Sa 15:00-18:00, Tu-Fr 08:30-12:45,15:00-19:00, Sa 08:30-12:45",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78 84 02 88",
+      "site_web": "http://www.boucheriesagne.com"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1428908259",
+    "nom": "Provifruits",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Villeurbanne.",
+    "localisation": {
+      "adresse": "33 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7709304,
+      "longitude": 4.8660036,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7709304,4.8660036"
+    },
+    "horaires": "Mo-Sa 09:00-20:00; Su 09:00-12:30",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 37 42 52 60",
+      "site_web": "https://www.cerise-et-potiron.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1428908285",
+    "nom": "Bibliopain, Maison Dias",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "55 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7710619,
+      "longitude": 4.8677176,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7710619,4.8677176"
+    },
+    "horaires": "Tu-Sa 06:00-20:00; Su 06:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1428908314",
+    "nom": "Les vergers de Zola",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Villeurbanne.",
+    "localisation": {
+      "adresse": "53 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7710268,
+      "longitude": 4.8674665,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7710268,4.8674665"
+    },
+    "horaires": "Mo,Tu,Th-Sa 07:00-20:00",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1428934939",
+    "nom": "Artisan Boulanger et Banette",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "62 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7708617,
+      "longitude": 4.8685569,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7708617,4.8685569"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1428946022",
+    "nom": "Boucherie des deux cours",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "112 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7704653,
+      "longitude": 4.8737983,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7704653,4.8737983"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1504504432",
+    "nom": "Martins Boucher",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "62 Rue Gabriel Péri",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7733211,
+      "longitude": 4.8669555,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7733211,4.8669555"
+    },
+    "horaires": "Tu,Th,Fr 07:30-12:30,15:30-19:00; Sa 07:30-13:00,15:30-18:00; Su 07:30-12:30; We 07:30-12:30",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78 89 74 03",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1504504437",
+    "nom": "L'atelier Salengro",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "31 Avenue Roger Salengro",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7760048,
+      "longitude": 4.8706205,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7760048,4.8706205"
+    },
+    "horaires": "Mo-Sa 06:30-19:30; Su 07:30-13:50",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 72 44 22 80",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1722030554",
+    "nom": "Le Fournil de Villeurbanne",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "73 Rue du 4 Août 1789",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7648636,
+      "longitude": 4.8816982,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7648636,4.8816982"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1739236906",
+    "nom": "Au Four de l'Angle",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "57 Rue du 1 Mars 1943",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7662598,
+      "longitude": 4.8897289,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7662598,4.8897289"
+    },
+    "horaires": "Mo-Su 06:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1819492335",
+    "nom": "Au Four de l'Angle",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "71 Rue Francis de Pressensé",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7719916,
+      "longitude": 4.8739168,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7719916,4.8739168"
+    },
+    "horaires": "Mo-Sa 06:00-20:00; Su 06:00-14:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1837445290",
+    "nom": "Boucherie bon coin",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "15 Rue Pierre Baratin",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7648982,
+      "longitude": 4.9013103,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7648982,4.9013103"
+    },
+    "horaires": "Tu-Su 08:00-14:00,15:00-20:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1837447216",
+    "nom": "Maison Balbali",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "19A Rue Pierre Baratin",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7645857,
+      "longitude": 4.901188,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7645857,4.901188"
+    },
+    "horaires": "Mo-Th 05:30-19:30, Fr,Sa 05:30-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1944110310",
+    "nom": "Bonne Pause",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "12ter Rue Greuze",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7731646,
+      "longitude": 4.8936568,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7731646,4.8936568"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2090255505",
+    "nom": "Maison Aïdane & Farel",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "86 Rue Léon Blum",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7599105,
+      "longitude": 4.898526,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7599105,4.898526"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2090255507",
+    "nom": "L & B",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "97bis Rue Léon Blum",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.760252,
+      "longitude": 4.8995357,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.760252,4.8995357"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2159893136",
+    "nom": "Boulangerie Ararat",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "37 Cours André Philip",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7727757,
+      "longitude": 4.8636263,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7727757,4.8636263"
+    },
+    "horaires": "Mo-Su 07:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2223197977",
+    "nom": "Boucherie du Tonkin",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "4 Rue Jacques Brel",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.773896,
+      "longitude": 4.8643785,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.773896,4.8643785"
+    },
+    "horaires": "Tu-Sa 09:00-13:30,15:30-20:00; Mo 13:30-20:00; Su 08:00-18:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2297010961",
+    "nom": "Banette",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "53 Rue Gabriel Péri",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7728385,
+      "longitude": 4.866258,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7728385,4.866258"
+    },
+    "horaires": "Mo-Su 05:30-21:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2297262713",
+    "nom": "Marché de Cusset",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Villeurbanne.",
+    "localisation": {
+      "adresse": "Place Victor Balland",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7662491,
+      "longitude": 4.8995998,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7662491,4.8995998"
+    },
+    "horaires": "We,Sa 05:00-14:00",
+    "produits": [
+      "Marche"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2311064204",
+    "nom": "Boucherie Slimani",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "61 Avenue Condorcet",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7743663,
+      "longitude": 4.8680961,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7743663,4.8680961"
+    },
+    "horaires": "Tu-Sa 08:00-13:00,15:30-19:30; Su 08:00-13:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 93 62 23",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2392431169",
+    "nom": "Al Baraka",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "114 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7618993,
+      "longitude": 4.880494,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7618993,4.880494"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 478683022",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2488465821",
+    "nom": "La cerise sur le gâteau",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "300 Rue Francis de Pressensé",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7685213,
+      "longitude": 4.8968016,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7685213,4.8968016"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2549687044",
+    "nom": "Super S",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Villeurbanne.",
+    "localisation": {
+      "adresse": "89 Rue du 4 Août 1789",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7648268,
+      "longitude": 4.8834757,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7648268,4.8834757"
+    },
+    "horaires": "Mo-Su 09:00-23:00",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2567551495",
+    "nom": "Le vaillant",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "3 Rue Edouard Vaillant",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7782335,
+      "longitude": 4.8796104,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7782335,4.8796104"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 22 91 26 82",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2587457471",
+    "nom": "La boulangerie",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "Boulevard Eugène Réguillon",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7619221,
+      "longitude": 4.8972784,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7619221,4.8972784"
+    },
+    "horaires": "Mo-Su 07:00-22:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2587457472",
+    "nom": "Boucherie Charcuterie Fresh Market",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "80 Boulevard Eugène Réguillon",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7617562,
+      "longitude": 4.8979072,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7617562,4.8979072"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2587457475",
+    "nom": "O'pain",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "80 Boulevard Eugène Réguillon",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7617494,
+      "longitude": 4.8976295,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7617494,4.8976295"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2623015180",
+    "nom": "Banette",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "260 Rue du 4 Août 1789",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7660034,
+      "longitude": 4.9003667,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7660034,4.9003667"
+    },
+    "horaires": "Mo-Fr 06:00-19:00; Sa 06:00-12:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_2818899239",
+    "nom": "Bubula",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "77 Rue Baraban",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7599174,
+      "longitude": 4.8681328,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7599174,4.8681328"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3139885739",
+    "nom": "Malatier",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "131 Rue de Sèze",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7691468,
+      "longitude": 4.8561282,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7691468,4.8561282"
+    },
+    "horaires": "Tu-Sa 06:15-20:30; Su 06:15-13:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3139885747",
+    "nom": "Le Fournil des Brotteaux",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "56 Boulevard des Brotteaux",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.76538,
+      "longitude": 4.8569213,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.76538,4.8569213"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3446956220",
+    "nom": "L'Argot",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "132 Rue Bugeaud",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7670196,
+      "longitude": 4.8560545,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7670196,4.8560545"
+    },
+    "horaires": "Tu,Th,Fr 08:00-14:30, Tu 16:30-19:00, Th,Fr 16:30-22:00, We 08:00-15:00, Sa 08:00-15:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78245788",
+      "site_web": "https://fr-fr.facebook.com/LArgot-767306976650922/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3446956221",
+    "nom": "Le Fournil de l'Artisan",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "185 Cours Lafayette",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7637854,
+      "longitude": 4.8578506,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7637854,4.8578506"
+    },
+    "horaires": "Mo-Fr 06:00-20:00; Sa 06:00-14:00; Su off",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78 52 88 81",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3453547090",
+    "nom": "Biscuiterie Martinez",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "82 Rue du 8 Mai 1945",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7763772,
+      "longitude": 4.8924163,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7763772,4.8924163"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3453557934",
+    "nom": "Sensations Gourmandes",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "188 Avenue Roger Salengro",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7817516,
+      "longitude": 4.887371,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7817516,4.887371"
+    },
+    "horaires": "Tu-Sa 06:30-19:30; Su 06:30-18:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3453709011",
+    "nom": "Marché des Buers",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Villeurbanne.",
+    "localisation": {
+      "adresse": "121 Rue du 8 Mai 1945",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7742125,
+      "longitude": 4.8937661,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7742125,4.8937661"
+    },
+    "horaires": "Mo 08:00-12:00",
+    "produits": [
+      "Marche"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3628175955",
+    "nom": "Chez Louis",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "65 Route de Genas",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7547769,
+      "longitude": 4.8807799,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7547769,4.8807799"
+    },
+    "horaires": "PH,Mo-Su 07:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 53 28 68",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3833020954",
+    "nom": "Paupiette",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "251 Rue Paul Bert",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7568041,
+      "longitude": 4.867024,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7568041,4.867024"
+    },
+    "horaires": "Tu-Fr 08:00-12:45, 15:00-19:00; Sa 08:00-12:45, 15:00-18:00; Su 08:00-12:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_3833021057",
+    "nom": "L'Epis Curien",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "248 Rue Paul Bert",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7566511,
+      "longitude": 4.8673878,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7566511,4.8673878"
+    },
+    "horaires": "Tu-Sa 06:15-13:15,15:00-19:15; Su 06:15-12:45",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78546810",
+      "site_web": "http://blog.philippehiriart.com/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4346112055",
+    "nom": "L'Artisan",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "21 Rue Danton",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7553268,
+      "longitude": 4.8575176,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7553268,4.8575176"
+    },
+    "horaires": "Mo-Fr 06:00-19:00, Sa 06:30-13:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 60 67 28",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4403247131",
+    "nom": "Belle Époque",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "24 Rue de la Viabert",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7662711,
+      "longitude": 4.8645981,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7662711,4.8645981"
+    },
+    "horaires": "Mo-Fr 07:00-13:30,16:00-19:00; Su 07:30-12:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4426303194",
+    "nom": "Boulangerie artisanale L'atelier",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "181 Cours Lafayette",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7637821,
+      "longitude": 4.856902,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7637821,4.856902"
+    },
+    "horaires": "Mo-Su 06:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4471398440",
+    "nom": "Boulangerie Fetishi",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "218 Rue Paul Bert",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7568922,
+      "longitude": 4.8642983,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7568922,4.8642983"
+    },
+    "horaires": "Mo-Fr 06:30-20:00; Sa,Su 07:00-13:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4471398448",
+    "nom": "Voie Verte",
+    "categorie": "producteur",
+    "is_bio": true,
+    "description": "Commerce de proximité (producteur) à Lyon.",
+    "localisation": {
+      "adresse": "24 Rue Gabillot",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7570194,
+      "longitude": 4.8644671,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7570194,4.8644671"
+    },
+    "horaires": "Mo-Fr 08:30-18:30; Sa 08:00-13:00",
+    "produits": [
+      "Producteur"
+    ],
+    "services": [
+      "acces_pmr",
+      "vente_directe"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": "https://www.voieverte.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4663215504",
+    "nom": "L'héritage",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "122 Rue de Sèze",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7689923,
+      "longitude": 4.8562016,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7689923,4.8562016"
+    },
+    "horaires": "Mo,Tu,Fr 08:00-13:30, We-Fr 08:00-19:30",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 65 78 20",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4723082347",
+    "nom": "Boulangerie Chalier",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "75 Rue Bellecombe",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7647214,
+      "longitude": 4.8638038,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7647214,4.8638038"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4790804808",
+    "nom": "M. Breton",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "58 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7634205,
+      "longitude": 4.8750288,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7634205,4.8750288"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4795379502",
+    "nom": "Maison Chadli",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "78 Cours de la République",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7641761,
+      "longitude": 4.8739294,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7641761,4.8739294"
+    },
+    "horaires": "Mo-Sa 06:00-20:00; Su 06:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33967226291",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4817448774",
+    "nom": "La Huche aux pains",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "1 Avenue Général Leclerc",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7592194,
+      "longitude": 4.8908757,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7592194,4.8908757"
+    },
+    "horaires": "Mo-Su 06:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4817448776",
+    "nom": "Délice du pain",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "52 Avenue Général Leclerc",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7562368,
+      "longitude": 4.8907916,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7562368,4.8907916"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4818968924",
+    "nom": "Au chien sous la table",
+    "categorie": "fromagerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (fromagerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "33 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7638935,
+      "longitude": 4.8736643,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7638935,4.8736643"
+    },
+    "horaires": "Tu-Fr 10:00-13:30,15:00-19:30; Sa 09:00-14:00,15:00-19:00",
+    "produits": [
+      "Fromagerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 9 86 76 36 34",
+      "site_web": "https://www.auchiensouslatable.com/blank-3-2"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4821072655",
+    "nom": "Maison Clément",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "40 Place Jules Grandclément",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7587605,
+      "longitude": 4.8876655,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7587605,4.8876655"
+    },
+    "horaires": "Mo-Su 06:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4821072660",
+    "nom": "Boucherie Grandclément",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "56 Place Jules Grandclément",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7589522,
+      "longitude": 4.8885483,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7589522,4.8885483"
+    },
+    "horaires": "Mo-Th 09:00-19:30; Fr 09:00-13:00,15:00-19:30; Sa 09:00-19:30; Su 09:00-14:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4821072664",
+    "nom": "La Maison Tradition",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "51 Place Jules Grandclément",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7593536,
+      "longitude": 4.8884742,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7593536,4.8884742"
+    },
+    "horaires": "Mo-Su 06:00-20:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4821072666",
+    "nom": "Boucherie Delice",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "13 Avenue Général Leclerc",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7585824,
+      "longitude": 4.8909569,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7585824,4.8909569"
+    },
+    "horaires": "Tu-Su 08:30-13:30,15:30-19:30",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4821072667",
+    "nom": "E&A",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "11 Avenue Général Leclerc",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7587585,
+      "longitude": 4.8909195,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7587585,4.8909195"
+    },
+    "horaires": "Mo,Tu,Th,Fr 08:00-12:30,15:30-19:00; Sa,Su 08:00-12:30",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4821072668",
+    "nom": "La Palme d'or",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "25 Avenue Général Leclerc",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7579155,
+      "longitude": 4.8910367,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7579155,4.8910367"
+    },
+    "horaires": "Mo-Su 07:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 9 82 24 04 24",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4822981782",
+    "nom": "Boucherie du tram",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "54 Avenue Général Leclerc",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7559359,
+      "longitude": 4.8908663,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7559359,4.8908663"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4827450260",
+    "nom": "Les délices de Charlie",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "249 Cours Lafayette",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7638234,
+      "longitude": 4.8641044,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7638234,4.8641044"
+    },
+    "horaires": "Mo-Sa 07:00-20:00; Su 07:00-13:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_4840140646",
+    "nom": "B. Dufour",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "18 Rue de Lorraine",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7638677,
+      "longitude": 4.8706695,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7638677,4.8706695"
+    },
+    "horaires": "Tu-Fr 06:30-12:30,15:30-19:00; Sa 06:30-13:00,15:30-18:30",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5032039123",
+    "nom": "La Huche aux Pains",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "78 Avenue Roger Salengro",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7766509,
+      "longitude": 4.8762078,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7766509,4.8762078"
+    },
+    "horaires": "Mo-Sa 08:00-20:30; Su 08:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 94 99 65",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5037538056",
+    "nom": "La Rose d'Or",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "115 Avenue Roger Salengro",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7784349,
+      "longitude": 4.8792476,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7784349,4.8792476"
+    },
+    "horaires": "Mo-Su 06:00-21:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 93 42 97",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5048830759",
+    "nom": "Le Moulin Aux Pain",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "146 Avenue Roger Salengro",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.780034,
+      "longitude": 4.8828443,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.780034,4.8828443"
+    },
+    "horaires": "Mo-Sa 07:30-19:30; Su off",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5099852763",
+    "nom": "Ô pain des délices",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "212 Rue Paul Bert",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.756957,
+      "longitude": 4.8634723,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.756957,4.8634723"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5099852764",
+    "nom": "Boucherie de la Villette",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "216 Rue Paul Bert",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7569098,
+      "longitude": 4.8640734,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7569098,4.8640734"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5275260662",
+    "nom": "Mickael Jammes - Charcuterie Traiteur",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "36 Rue Michel Servet",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7666721,
+      "longitude": 4.8788234,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7666721,4.8788234"
+    },
+    "horaires": "Tu-Sa 08:00-19:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 84 71 23",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5305852539",
+    "nom": "Marché Gabillot",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Lyon.",
+    "localisation": {
+      "adresse": "Rue Gabillot",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7576059,
+      "longitude": 4.8648489,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7576059,4.8648489"
+    },
+    "horaires": "We,Fr 06:00-13:00; Su 06:00-13:30",
+    "produits": [
+      "Marche"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5305859413",
+    "nom": "Boucherie Hallal des Maisons Neuves",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "24 Place des Maisons Neuves",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.755632,
+      "longitude": 4.8767379,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.755632,4.8767379"
+    },
+    "horaires": "Fr 09:00-13:00,15:00-20:00; Tu-Th,Sa,Su 09:00-20:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5305859414",
+    "nom": "Saveur du Pain",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "22 Place des Maisons Neuves",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7555348,
+      "longitude": 4.8765626,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7555348,4.8765626"
+    },
+    "horaires": "Mo-Fr 06:00-21:00; Sa-Su 07:00-21:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5347220194",
+    "nom": "Au Fourn'ile de la Tentation",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "94 Rue Louis Becker",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7649999,
+      "longitude": 4.8729796,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7649999,4.8729796"
+    },
+    "horaires": "Mo-Sa 07:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5412663059",
+    "nom": "Boucherie Rose d'Orient Charpennes",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "58 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7708183,
+      "longitude": 4.8680972,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7708183,4.8680972"
+    },
+    "horaires": "Mo-Su,PH 08:30-19:30",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5665579344",
+    "nom": "Maison Balbali",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "5 Place des Maisons Neuves",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.755937,
+      "longitude": 4.8763621,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.755937,4.8763621"
+    },
+    "horaires": "Mo-Sa 06:00-20:00; Su 05:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": "https://www.maison-balbali.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_5665579347",
+    "nom": "Boucherie des Maisons Neuves",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "28 Rue Frédéric Mistral",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7560006,
+      "longitude": 4.8760193,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7560006,4.8760193"
+    },
+    "horaires": "Mo off; Tu,Th 07:30-12:45,15:00-19:00; We 07:30-12:45; Fr-Sa 07:00-13:00,15:00-19:00; Su 08:30-13:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_6012641205",
+    "nom": "Maison Moine",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "1 Rue du Canal",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7862656,
+      "longitude": 4.8948641,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7862656,4.8948641"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_6274774995",
+    "nom": "Terres Lyonnaises",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Villeurbanne.",
+    "localisation": {
+      "adresse": "Avenue du Commandant L'Herminier",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7704994,
+      "longitude": 4.885158,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7704994,4.885158"
+    },
+    "horaires": "Tu-Sa 08:30-19:30; Su 08:30-12:30",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78 03 34 74",
+      "site_web": "http://www.bail-distribution.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_6342849866",
+    "nom": "Maison Achard",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "84 Route de Genas",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7542322,
+      "longitude": 4.8832497,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7542322,4.8832497"
+    },
+    "horaires": "Su 06:00-14:00; Mo-Sa 06:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_6435722716",
+    "nom": "Campaillette",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "43 Rue Desaix",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7577227,
+      "longitude": 4.8565651,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7577227,4.8565651"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_6548933368",
+    "nom": "Chez Jules",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "32 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7705722,
+      "longitude": 4.8652696,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7705722,4.8652696"
+    },
+    "horaires": "Mo-Sa 06:45-20:00; Su,PH 07:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 72 81 79 81",
+      "site_web": "https://www.boulangeriechezjules.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_6984829798",
+    "nom": "Boulangerie du Totem",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "54 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.763518,
+      "longitude": 4.8746715,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.763518,4.8746715"
+    },
+    "horaires": "Mo-Su 05:20-21:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 487 61 60 22",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_7017437953",
+    "nom": "Comptoir de l'artisan",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "123 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7612942,
+      "longitude": 4.8837639,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7612942,4.8837639"
+    },
+    "horaires": "Mo-Sa 06:30-20:00; Su,PH 07:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_7101669334",
+    "nom": "Dorner Frères",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "91 Boulevard des Belges",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7695965,
+      "longitude": 4.8576835,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7695965,4.8576835"
+    },
+    "horaires": "Tu-Sa 09:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 72 83 96 28",
+      "site_web": "https://www.dorner-freres.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_7276578390",
+    "nom": "Boucherie République",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "6 Cours de la République",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7710061,
+      "longitude": 4.8735603,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7710061,4.8735603"
+    },
+    "horaires": "Tu-Fr 09:00-13:30,15:00-19:30; Sa 09:00-19:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 9 81 36 06 71",
+      "site_web": "https://www.boucherie-villeurbanne.com/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_7276578407",
+    "nom": "Au Pain Gourmand",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "53 Rue Anatole France",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.767415,
+      "longitude": 4.8737339,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.767415,4.8737339"
+    },
+    "horaires": "Mo-Fr 06:00-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 9 86 27 89 73",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_7500688088",
+    "nom": "Stop & Shop",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Villeurbanne.",
+    "localisation": {
+      "adresse": "111 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7618376,
+      "longitude": 4.8817195,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7618376,4.8817195"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_7552254910",
+    "nom": "La maison des Pains",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "92 Avenue Félix Faure",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7533277,
+      "longitude": 4.8576625,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7533277,4.8576625"
+    },
+    "horaires": "Mo-Su 06:30-19:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_7673340823",
+    "nom": "Boulangerie Patisserie Delorme",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "109 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7707513,
+      "longitude": 4.87337,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7707513,4.87337"
+    },
+    "horaires": "Mo-Fr 06:00-19:30; Sa 07:00-13:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 78 89 90 73",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_7934864443",
+    "nom": "Moello",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "74 Cours Vitton",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7697964,
+      "longitude": 4.8565554,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7697964,4.8565554"
+    },
+    "horaires": "Mo-Su,PH 07:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 72 14 44 54",
+      "site_web": "https://moello.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_8114603988",
+    "nom": "Tekari",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "155 Rue Alexis Perroncel",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7761925,
+      "longitude": 4.8850466,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7761925,4.8850466"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_8158445841",
+    "nom": "Les délices de Norah",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "9 Place des Maisons Neuves",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7560308,
+      "longitude": 4.8767314,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7560308,4.8767314"
+    },
+    "horaires": "05:00-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_8188242002",
+    "nom": "Arici",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "2 Rue Françoise Giroud",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7820478,
+      "longitude": 4.8885658,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7820478,4.8885658"
+    },
+    "horaires": "Mo-Fr 06:00-20:00; Sa,Su 06:30-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_8193121347",
+    "nom": "Pierre et Marcellin",
+    "categorie": "fromagerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (fromagerie) à Lyon.",
+    "localisation": {
+      "adresse": "253 Rue Paul Bert",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.756789,
+      "longitude": 4.8672174,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.756789,4.8672174"
+    },
+    "horaires": "Tu-Sa 09:00-13:00,15:30-19:00; Su 09:00-12:00",
+    "produits": [
+      "Fromagerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 9 81 14 16 14",
+      "site_web": "https://pierre-et-marcellin.com/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_8327806384",
+    "nom": "Boucherie du Cours",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "7 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7638769,
+      "longitude": 4.8711843,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7638769,4.8711843"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_9280707729",
+    "nom": "Délices Lafayette",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "320 Cours Lafayette",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7636423,
+      "longitude": 4.8699252,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7636423,4.8699252"
+    },
+    "horaires": "Mo-Sa 06:00-20:30; Su 06:30-19:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_9532416101",
+    "nom": "Le Palais des Pains",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "345 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7662876,
+      "longitude": 4.8976464,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7662876,4.8976464"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_9691787884",
+    "nom": "Banette",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "10 Rue Léon Blum",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7594574,
+      "longitude": 4.8917187,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7594574,4.8917187"
+    },
+    "horaires": "Mo-Sa 06:30-21:00; Su 06:30-19:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_9692078404",
+    "nom": "Boucherie Al Maïdah",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "70 Rue Léon Blum",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7599031,
+      "longitude": 4.8967498,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7599031,4.8967498"
+    },
+    "horaires": "Mo-Su 08:00-20:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_9968166272",
+    "nom": "Boucherie Lafayette",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "270 Cours Lafayette",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7635924,
+      "longitude": 4.8657343,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7635924,4.8657343"
+    },
+    "horaires": "Mo-Fr 08:00-13:00,15:00-20:00; Sa 08:00-20:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_9999146574",
+    "nom": "La Bouche qui Rit",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "202C Avenue Roger Salengro",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7820111,
+      "longitude": 4.8883971,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7820111,4.8883971"
+    },
+    "horaires": "Mo-Su 08:00-20:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_10228335236",
+    "nom": "La Boucherie De Saint-Clair",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "137 Grande Rue de Saint-Clair",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7906688,
+      "longitude": 4.858645,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7906688,4.858645"
+    },
+    "horaires": "Tu-Th 08:30-19:30; Fr 08:30-12:30,13:30-19:30; Sa 09:00-19:00; Su 09:00-17:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_10676666087",
+    "nom": "Mariette",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "95 Cours Vitton",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.77052,
+      "longitude": 4.8618788,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.77052,4.8618788"
+    },
+    "horaires": "Mo-Su 06:30-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_11278316969",
+    "nom": "Fournil Alma",
+    "categorie": "boulangerie",
+    "is_bio": true,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "27 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.763878,
+      "longitude": 4.8729443,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.763878,4.8729443"
+    },
+    "horaires": "Tu-Fr 09:00-19:00; Sa 09:00-13:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+339 81 88 71 61",
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_11432889032",
+    "nom": "AMAP Bellecombe",
+    "categorie": "primeur",
+    "is_bio": true,
+    "description": "Association pour le Maintien de l’Agriculture Paysanne. Livraison de Légumes et Oeufs tous les mercredis, de viande tous les mois et ponctuellement d'autres produits. Associé au Jardin des Part'âges pour le lieu de livraison.",
+    "localisation": {
+      "adresse": "169 Avenue Thiers",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7657182,
+      "longitude": 4.8622228,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7657182,4.8622228"
+    },
+    "horaires": "We 18:30-19:30; Th 09:30-12:00",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": "https://amapbellecombe.wordpress.com/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_11622858449",
+    "nom": "La Tour Du Pain",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "4 Rue Saint Jean",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7763644,
+      "longitude": 4.9010123,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7763644,4.9010123"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_11722247608",
+    "nom": "Le bouchon de paille",
+    "categorie": "fromagerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (fromagerie) à Lyon.",
+    "localisation": {
+      "adresse": "47 Rue Juliette Récamier",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7676877,
+      "longitude": 4.857926,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7676877,4.857926"
+    },
+    "horaires": "Mo-Sa 09:00-19:30",
+    "produits": [
+      "Fromagerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": "https://www.lebouchondepaille.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_11863047954",
+    "nom": "Le Marché Lyonnais",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Lyon.",
+    "localisation": {
+      "adresse": "252 Rue Paul Bert",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7566275,
+      "longitude": 4.8677495,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7566275,4.8677495"
+    },
+    "horaires": "Tu-Fr 10:00-13:00,15:30-19:00; Sa 09:00-13:00,15:30-19:00",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 6 23 79 28 70",
+      "site_web": "https://www.lemarchelyonnais.fr"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_11942280062",
+    "nom": "NAAN",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "45 Allée du Mens",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7810864,
+      "longitude": 4.9070458,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7810864,4.9070458"
+    },
+    "horaires": "Mo 09:00-17:00; Tu-Fr 07:00-17:00; Sa 07:00-13:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_11991509115",
+    "nom": "Boulangerie Pâtisserie de la Grappinière",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Vaulx-en-Velin.",
+    "localisation": {
+      "adresse": "6 Rue d'Artik",
+      "code_postal": "69120",
+      "ville": "Vaulx-en-Velin",
+      "latitude": 45.7883562,
+      "longitude": 4.9131476,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7883562,4.9131476"
+    },
+    "horaires": "Mo-Su 06:30-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12042014640",
+    "nom": "Boulangerie Prestipino",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "13 Avenue Antoine Dutriévoz",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7708339,
+      "longitude": 4.8618928,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7708339,4.8618928"
+    },
+    "horaires": "Mo-Fr 06:30-19:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12049462821",
+    "nom": "boucherie COLLOMB Xavier",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "131 Rue Alexis Perroncel",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7757009,
+      "longitude": 4.8829322,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7757009,4.8829322"
+    },
+    "horaires": "Tu-Sa 08:00-12:30,16:00-19:00",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12163551760",
+    "nom": "Les délices de Villeurbanne",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "150 Rue du 4 Août 1789",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7642383,
+      "longitude": 4.8900211,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7642383,4.8900211"
+    },
+    "horaires": "Mo-Su,PH 06:30-21:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12180959876",
+    "nom": "Maison Habhab",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "102 Cours Vitton",
+      "code_postal": "69006",
+      "ville": "Lyon",
+      "latitude": 45.7701995,
+      "longitude": 4.8606763,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7701995,4.8606763"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12206480869",
+    "nom": "Chez Louis",
+    "categorie": "boulangerie",
+    "is_bio": true,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "117 Rue Francis de Pressensé",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7719002,
+      "longitude": 4.8789102,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7719002,4.8789102"
+    },
+    "horaires": "Mo-Fr 07:00-19:00; Su 07:00-13:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12390262770",
+    "nom": "Les Puces du Canal",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Villeurbanne.",
+    "localisation": {
+      "adresse": "5 Rue Eugène Pottier",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7852234,
+      "longitude": 4.896059,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7852234,4.896059"
+    },
+    "horaires": "Th 07:00-13:00, Sa 07:00-13:00, Su 07:00-15:00",
+    "produits": [
+      "Marche"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 69 85 66 28",
+      "site_web": "https://www.pucesducanal.com"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12466597391",
+    "nom": "Maison Clarisse",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "42 Rue Poizat",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7562241,
+      "longitude": 4.8916841,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7562241,4.8916841"
+    },
+    "horaires": "Mo-Sa 06:30-19:30",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12677776262",
+    "nom": "Le meunier",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "165 Rue Jean Voillot",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7534702,
+      "longitude": 4.9106771,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7534702,4.9106771"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_12741584763",
+    "nom": "Marché de la Ferrandière",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Villeurbanne.",
+    "localisation": {
+      "adresse": "22 Avenue Antoine de Saint-Exupéry",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7589287,
+      "longitude": 4.8778633,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7589287,4.8778633"
+    },
+    "horaires": "We, Sa 08:00-12:00",
+    "produits": [
+      "Marche"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13046263944",
+    "nom": "Rue des producteurs",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Villeurbanne.",
+    "localisation": {
+      "adresse": "176 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7691362,
+      "longitude": 4.8807767,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7691362,4.8807767"
+    },
+    "horaires": "Mo 14:30-19:30; Tu-Fr 10:00-19:30; Sa 09:30-19:30; Su 10:00-13:00",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": "https://ruedesproducteurs.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13065054525",
+    "nom": "Gérentes",
+    "categorie": "fromagerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (fromagerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "36 Rue Michel Servet",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.766548,
+      "longitude": 4.8788181,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.766548,4.8788181"
+    },
+    "horaires": "Tu-Fr 09:00-12:30,15:00-19:00; Sa 09:00-13:00,14:00-19:00",
+    "produits": [
+      "Fromagerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13207305297",
+    "nom": "Boucherie du bonheur",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "144 Cours Tolstoï",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7607515,
+      "longitude": 4.885136,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7607515,4.885136"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13279196122",
+    "nom": "L'Actéa",
+    "categorie": "fromagerie",
+    "is_bio": false,
+    "description": "Fromages mais aussi confitures, crackers et vins.",
+    "localisation": {
+      "adresse": "26 Rue Paul Verlaine",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7670688,
+      "longitude": 4.880137,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7670688,4.880137"
+    },
+    "horaires": "Tu-Fr 09:00-12:30, 15:00-19:00; Sa 09:00-13:00, 15:00-19:00",
+    "produits": [
+      "Fromagerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13776207701",
+    "nom": "La TRADITION de Villeurbanne",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "26 Rue Marguerite",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7779503,
+      "longitude": 4.8695279,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7779503,4.8695279"
+    },
+    "horaires": "Mo-Su 06:00-21:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13893484343",
+    "nom": "Boucherie Bel Air",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "10 Allée des Cèdres",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7564275,
+      "longitude": 4.9105985,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7564275,4.9105985"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13893487503",
+    "nom": "Al Baraka",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "3 Avenue de la Rize",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7695616,
+      "longitude": 4.9066381,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7695616,4.9066381"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13893490503",
+    "nom": "Boucherie Abdelghani",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Lyon.",
+    "localisation": {
+      "adresse": "155 Rue Baraban",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7549924,
+      "longitude": 4.8669967,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7549924,4.8669967"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13893493802",
+    "nom": "Boucherie De La Liberté",
+    "categorie": "boucherie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boucherie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "336 Cours Emile Zola",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7660097,
+      "longitude": 4.8980546,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7660097,4.8980546"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boucherie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_13975540479",
+    "nom": "Tas Firin",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "8 allée des cèdres",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7564741,
+      "longitude": 4.9105728,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7564741,4.9105728"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_14078844614",
+    "nom": "Au Pain Choc",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "Avenue du Commandant L'Herminier",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7702506,
+      "longitude": 4.8851279,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7702506,4.8851279"
+    },
+    "horaires": "06:00-21:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_60809371",
+    "nom": "Place Chanoine Boursier",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Villeurbanne.",
+    "localisation": {
+      "adresse": "13 Rue Michel Servet",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7683877,
+      "longitude": 4.8784,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7683877,4.8784"
+    },
+    "horaires": "Tu,Th,Sa 07:30-13:30",
+    "produits": [
+      "Marche"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_62335920",
+    "nom": "Provifruits",
+    "categorie": "primeur",
+    "is_bio": false,
+    "description": "Commerce de proximité (primeur) à Lyon.",
+    "localisation": {
+      "adresse": "3 Rue Girié",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7546086,
+      "longitude": 4.8759867,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7546086,4.8759867"
+    },
+    "horaires": "Mo-Sa 08:00-19:30, Su 08:30-12:30",
+    "produits": [
+      "Primeur"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": "+33 4 72 34 57 29",
+      "site_web": "https://www.cerise-et-potiron.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_85023451",
+    "nom": "La Panetière",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Villeurbanne.",
+    "localisation": {
+      "adresse": "1 Rue de Milan",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7738133,
+      "longitude": 4.8691989,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7738133,4.8691989"
+    },
+    "horaires": "Mo-Fr 07:00-20:00; Su 07:00-14:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [
+      "acces_pmr"
+    ],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_340335212",
+    "nom": "Les Puces du Canal",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Villeurbanne.",
+    "localisation": {
+      "adresse": "1 Rue du Canal",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.785912,
+      "longitude": 4.8945906,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.785912,4.8945906"
+    },
+    "horaires": "Th 07:00-13:00; Sa 09:00-13:00; Su 07:00-15:00",
+    "produits": [
+      "Marche"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": "http://www.pucesducanal.com/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_636520866",
+    "nom": "Super Marché aux Puces",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Vaulx-en-Velin.",
+    "localisation": {
+      "adresse": "21 Rue Claudia",
+      "code_postal": "69120",
+      "ville": "Vaulx-en-Velin",
+      "latitude": 45.7726313,
+      "longitude": 4.9067502,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7726313,4.9067502"
+    },
+    "horaires": "Horaires non renseignés",
+    "produits": [
+      "Marche"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1071998611",
+    "nom": "Brioche Dorée",
+    "categorie": "boulangerie",
+    "is_bio": false,
+    "description": "Commerce de proximité (boulangerie) à Lyon.",
+    "localisation": {
+      "adresse": "100 Rue de Bonnel",
+      "code_postal": "69003",
+      "ville": "Lyon",
+      "latitude": 45.7617416,
+      "longitude": 4.8564653,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7617416,4.8564653"
+    },
+    "horaires": "Mo-Sa 09:30-20:00",
+    "produits": [
+      "Boulangerie"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": "+33 4 78 62 36 30",
+      "site_web": "https://www.briochedoree.fr/"
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  },
+  {
+    "id": "osm_1131106404",
+    "nom": "Marché Alimentaire de Grandclément",
+    "categorie": "marche",
+    "is_bio": false,
+    "description": "Commerce de proximité (marche) à Villeurbanne.",
+    "localisation": {
+      "adresse": "Boulevard Eugène Réguillon",
+      "code_postal": "69100",
+      "ville": "Villeurbanne",
+      "latitude": 45.7607062,
+      "longitude": 4.8935286,
+      "lien_google_maps": "https://www.google.com/maps/search/?api=1&query=45.7607062,4.8935286"
+    },
+    "horaires": "Tu-Su 08:30-12:30; We,Fr,Sa off",
+    "produits": [
+      "Marche"
+    ],
+    "services": [],
+    "contact": {
+      "telephone": null,
+      "site_web": null
+    },
+    "source_donnee": "OpenStreetMap",
+    "derniere_maj": "2026-12-01"
+  }
+]
