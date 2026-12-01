@@ -1,11 +1,11 @@
 /** Identifiants des catégories de commerce. Ajouter une catégorie ici puis dans constants/categories.ts. */
 export type CategoryId =
-  | 'alimentation'
-  | 'mode'
-  | 'artisanat'
-  | 'restauration'
-  | 'culture'
-  | 'bien-etre';
+  | 'boucherie'
+  | 'boulangerie'
+  | 'fromagerie'
+  | 'marche'
+  | 'primeur'
+  | 'producteur';
 
 export interface Category {
   id: CategoryId;

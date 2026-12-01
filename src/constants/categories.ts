@@ -1,12 +1,12 @@
 import type { Category, CategoryId } from '../types/commerce';
 
 export const CATEGORIES: Category[] = [
-  { id: 'alimentation', label: 'Alimentation', color: '#6b8f47', icon: '🥖' },
-  { id: 'mode', label: 'Mode', color: '#b5532f', icon: '👗' },
-  { id: 'artisanat', label: 'Artisanat', color: '#8a5a3b', icon: '🏺' },
-  { id: 'restauration', label: 'Restauration', color: '#c27d1f', icon: '🍽️' },
-  { id: 'culture', label: 'Culture & librairies', color: '#4f6d7a', icon: '📚' },
-  { id: 'bien-etre', label: 'Bien-être', color: '#8e5f84', icon: '🌿' },
+  { id: 'boucherie', label: 'Boucherie', color: '#b5532f', icon: '🥩' },
+  { id: 'boulangerie', label: 'Boulangerie', color: '#c27d1f', icon: '🥖' },
+  { id: 'fromagerie', label: 'Fromagerie', color: '#d9a441', icon: '🧀' },
+  { id: 'marche', label: 'Marché', color: '#4f8a5b', icon: '🧺' },
+  { id: 'primeur', label: 'Primeur', color: '#6b8f47', icon: '🥕' },
+  { id: 'producteur', label: 'Producteur', color: '#8a5a3b', icon: '🚜' },
 ];
 
 const CATEGORY_BY_ID = new Map(CATEGORIES.map((c) => [c.id, c]));
