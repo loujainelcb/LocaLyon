@@ -11,14 +11,18 @@ OVERPASS_URLS = [
 ]
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "commerce.json"
 
-# Rectangle GPS autour de Villeurbanne (Sud, Ouest, Nord, Est) — exécution ultra-rapide
-BBOX = "45.753,4.856,45.793,4.918"
-
-QUERY = f"""
-[out:json][timeout:60];
+# 69123 = Lyon (tous arrondissements), 69266 = Villeurbanne
+QUERY = """
+[out:json][timeout:90];
 (
-  nwr["shop"~"greengrocer|farm|organic|cheese|bakery|butcher"]({BBOX});
-  nwr["amenity"="marketplace"]({BBOX});
+  area["ref:INSEE"="69123"];
+  area["ref:INSEE"="69266"];
+)->.searchArea;
+(
+  node["shop"~"bakery|butcher|greengrocer|cheese|farm|organic"](area.searchArea);
+  way["shop"~"bakery|butcher|greengrocer|cheese|farm|organic"](area.searchArea);
+  node["amenity"="marketplace"](area.searchArea);
+  way["amenity"="marketplace"](area.searchArea);
 );
 out center;
 """
@@ -32,6 +36,7 @@ CATEGORY_MAP = {
     "butcher": "boucherie",
 }
 
+
 def completer_adresse(lat: float, lon: float) -> tuple[str, str, str]:
     try:
         url = f"https://api-adresse.data.gouv.fr/reverse/?lon={lon}&lat={lat}"
@@ -41,12 +46,12 @@ def completer_adresse(lat: float, lon: float) -> tuple[str, str, str]:
             props = features[0]["properties"]
             return (
                 props.get("name", "Adresse non renseignée"),
-                props.get("postcode", "69100"),
-                props.get("city", "Villeurbanne"),
+                props.get("postcode", ""),
+                props.get("city", ""),
             )
     except Exception:
         pass
-    return "Adresse non renseignée", "69100", "Villeurbanne"
+    return "Adresse non renseignée", "", ""
 
 
 def normalize_element(el: dict) -> dict | None:
@@ -59,9 +64,9 @@ def normalize_element(el: dict) -> dict | None:
     if not nom or lat is None or lon is None:
         return None
 
-    # Écarte les commerces situés juste de l'autre côté de la frontière (Lyon, Bron, Vaulx)
+    # Accepte uniquement Lyon et Villeurbanne si la ville est précisée
     ville_tag = tags.get("addr:city", "")
-    if ville_tag and "villeurbanne" not in ville_tag.lower():
+    if ville_tag and not any(v in ville_tag.lower() for v in ("lyon", "villeurbanne")):
         return None
 
     shop_type = tags.get("shop")
@@ -73,10 +78,14 @@ def normalize_element(el: dict) -> dict | None:
     is_bio = tags.get("organic") in ("yes", "only") or shop_type == "organic"
 
     rue = f"{tags.get('addr:housenumber', '')} {tags.get('addr:street', '')}".strip()
-    code_postal = tags.get("addr:postcode", "69100")
-    ville = ville_tag or "Villeurbanne"
+    code_postal = tags.get("addr:postcode", "")
+    ville = tags.get("addr:city", "")
 
-    if not rue: rue, code_postal, ville = completer_adresse(lat, lon)
+    if not rue or not code_postal or not ville:
+        rue_api, cp_api, ville_api = completer_adresse(lat, lon)
+        rue = rue or rue_api
+        code_postal = code_postal or cp_api
+        ville = ville or ville_api
 
     services = []
     if tags.get("post_office") == "parcel_pickup" or "relais" in tags.get("description", "").lower():
@@ -86,12 +95,14 @@ def normalize_element(el: dict) -> dict | None:
     if categorie == "producteur":
         services.append("vente_directe")
 
+    lieu_desc = f" à {ville}" if ville else ""
+
     return {
         "id": f"osm_{el['id']}",
         "nom": nom,
         "categorie": categorie,
         "is_bio": is_bio,
-        "description": tags.get("description") or f"Commerce de proximité ({categorie}) à {ville}.",
+        "description": tags.get("description") or f"Commerce de proximité ({categorie}){lieu_desc}.",
         "localisation": {
             "adresse": rue or "Adresse non renseignée",
             "code_postal": code_postal,
@@ -113,7 +124,7 @@ def normalize_element(el: dict) -> dict | None:
 
 
 def main():
-    print("Récupération des commerces de Villeurbanne via OpenStreetMap...")
+    print("Récupération des commerces de Lyon et Villeurbanne via OpenStreetMap...")
     headers = {
         "User-Agent": "LocaLyon-INSA-StudentProject/1.0",
         "Accept": "application/json",
@@ -123,7 +134,7 @@ def main():
     for url in OVERPASS_URLS:
         try:
             print(f"Tentative sur {url}...")
-            response = requests.post(url, data={"data": QUERY}, headers=headers, timeout=45)
+            response = requests.post(url, data={"data": QUERY}, headers=headers, timeout=90)
             response.raise_for_status()
             elements = response.json().get("elements", [])
             break
@@ -134,6 +145,7 @@ def main():
     if elements is None:
         raise RuntimeError("Tous les serveurs OpenStreetMap sont temporairement surchargés. Réessaie dans 1 minute.")
 
+    print(f"{len(elements)} éléments bruts récupérés, nettoyage et géocodage en cours...")
     commerces = [
         item for el in elements if (item := normalize_element(el)) is not None
     ]
@@ -143,6 +155,7 @@ def main():
         json.dump(commerces, f, ensure_ascii=False, indent=2)
 
     print(f"Terminé : {len(commerces)} commerces enregistrés dans {OUTPUT_PATH}")
+
 
 if __name__ == "__main__":
     main()
